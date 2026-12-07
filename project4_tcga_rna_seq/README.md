@@ -62,3 +62,6 @@ Run the R script to process the extracted tables and render the comparative expr
 Rscript ./scripts/boxplot.R
 
 ```
+### Example plot:
+<img width="1800" height="2100" alt="image" src="https://github.com/user-attachments/assets/c609e3eb-d670-44f1-b68d-1a046c93574b" />
+
